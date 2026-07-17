@@ -1,0 +1,154 @@
+.ending-page {
+  min-height: 100vh;
+
+  background:
+      linear-gradient(
+          #06040d,
+          #1d0930,
+          #2f0d4f
+      );
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  color: white;
+
+  overflow: hidden;
+
+  position: relative;
+
+  padding: 30px;
+}
+
+.ending-page h1 {
+  color: #ffb3d6;
+
+  font-size: 2.5rem;
+}
+
+.ending-page p {
+  margin-top: 20px;
+
+  line-height: 2;
+}
+
+.ending-page button {
+  margin-top: 40px;
+
+  border: none;
+
+  padding: 16px 35px;
+
+  border-radius: 35px;
+
+  background:
+      linear-gradient(
+          90deg,
+          #ff4b91,
+          #ff9ecb
+      );
+
+  color: white;
+}
+
+.ring {
+  font-size: 5rem;
+
+  margin-top: 40px;
+
+  animation:
+      pulse 2s infinite;
+}
+
+.star {
+  position: absolute;
+
+  bottom: -100px;
+
+  animation:
+      stars 10s linear infinite;
+
+  opacity: .5;
+}
+
+@keyframes stars {
+
+  from {
+      transform:
+          translateY(0);
+  }
+
+  to {
+      transform:
+          translateY(-120vh);
+  }
+}
+
+@keyframes pulse {
+
+  0% {
+      transform: scale(1);
+  }
+
+  50% {
+      transform: scale(1.2);
+  }
+
+  100% {
+      transform: scale(1);
+  }
+}
+.final-photo {
+
+  width: 260px;
+
+  height: 340px;
+
+  object-fit: cover;
+
+  margin-top: 35px;
+
+  border-radius: 30px;
+
+  border:
+      5px solid #ffb6d9;
+
+  box-shadow:
+      0 0 50px
+      rgba(255,105,180,.5);
+
+  animation:
+      photoFade 1.5s;
+}
+
+@keyframes photoFade {
+
+  from {
+      opacity: 0;
+      transform:
+          scale(.8);
+  }
+
+  to {
+      opacity: 1;
+      transform:
+          scale(1);
+  }
+}
+
+.forever-text {
+
+  margin-top: 30px;
+
+  color: #ffb6d9;
+
+  line-height: 2;
+
+  text-align: center;
+}

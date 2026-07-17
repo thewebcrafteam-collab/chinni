@@ -1,0 +1,116 @@
+.cake-page {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  overflow: hidden;
+
+  background:
+      linear-gradient(
+          180deg,
+          #090612,
+          #1a0824,
+          #34104c
+      );
+
+  color: white;
+
+  padding: 20px;
+}
+
+.cake-page h1 {
+  color: #ff8fc7;
+
+  font-size: 2rem;
+}
+
+.candles {
+  margin-top: 50px;
+
+  font-size: 5rem;
+
+  animation:
+      glow 1.5s infinite;
+
+  cursor: pointer;
+}
+
+.cake {
+  margin-top: 40px;
+
+  font-size: 8rem;
+
+  animation:
+      bounce 2s infinite;
+}
+
+.knife {
+  margin-top: 50px;
+
+  font-size: 4rem;
+
+  cursor: grab;
+
+  animation:
+      swipe 1.5s infinite;
+}
+
+.confetti {
+  position: absolute;
+
+  top: 80px;
+
+  font-size: 3rem;
+
+  animation:
+      fall 3s linear infinite;
+}
+
+@keyframes glow {
+  0%,100% {
+    filter:
+      drop-shadow(
+        0 0 5px gold
+      );
+  }
+
+  50% {
+    filter:
+      drop-shadow(
+        0 0 20px gold
+      );
+  }
+}
+
+@keyframes bounce {
+  50% {
+    transform:
+      translateY(-15px);
+  }
+}
+
+@keyframes swipe {
+  50% {
+    transform:
+      translateX(60px);
+  }
+}
+
+@keyframes fall {
+  from {
+    transform:
+      translateY(-100px);
+  }
+
+  to {
+    transform:
+      translateY(600px);
+  }
+}

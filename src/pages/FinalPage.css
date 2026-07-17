@@ -1,0 +1,99 @@
+.final-page {
+  width: 100%;
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      180deg,
+      #07040d,
+      #15081f,
+      #2c1142
+    );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+  position: relative;
+
+  padding: 25px;
+}
+
+.final-card {
+  width: 100%;
+  max-width: 500px;
+
+  background:
+    rgba(255,255,255,.08);
+
+  backdrop-filter: blur(20px);
+
+  border-radius: 35px;
+
+  padding: 40px;
+
+  text-align: center;
+
+  box-shadow:
+    0 0 60px rgba(255,105,180,.2);
+
+  z-index: 5;
+}
+
+.final-card h1 {
+  color: #ff9fc7;
+  margin-bottom: 35px;
+}
+
+.final-card p {
+  color: white;
+  line-height: 2;
+  margin-top: 20px;
+}
+
+.final-card h2 {
+  margin-top: 50px;
+  color: #ffb8da;
+}
+
+.heart {
+  position: absolute;
+  bottom: -100px;
+
+  animation:
+    floatHeart 10s linear infinite;
+
+  opacity: .5;
+}
+
+@keyframes floatHeart {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform:
+      translateY(-130vh);
+  }
+}
+.final-photos {
+  display: flex;
+  gap: 12px;
+
+  justify-content: center;
+
+  margin-bottom: 30px;
+}
+
+.final-photos img {
+  width: 90px;
+  height: 90px;
+
+  object-fit: cover;
+
+  border-radius: 20px;
+
+  box-shadow:
+      0 10px 25px rgba(0,0,0,.25);
+}

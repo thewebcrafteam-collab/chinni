@@ -1,0 +1,144 @@
+.birthday-container {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+      linear-gradient(
+          to bottom,
+          #070612,
+          #17051f,
+          #2f0b3f
+      );
+
+  overflow: hidden;
+  position: relative;
+
+  padding: 20px;
+}
+
+.birthday-card {
+  width: 100%;
+  max-width: 420px;
+
+  text-align: center;
+
+  padding: 40px 25px;
+
+  background:
+      rgba(255,255,255,.08);
+
+  backdrop-filter: blur(20px);
+
+  border-radius: 35px;
+
+  z-index: 5;
+
+  box-shadow:
+      0 0 50px rgba(255,105,180,.2);
+}
+
+.small-text {
+  color: #ffd6e7;
+  margin-bottom: 20px;
+}
+
+.birthday-card h1 {
+  font-size: 2rem;
+
+  background:
+      linear-gradient(
+          90deg,
+          #ff9a9e,
+          #fad0c4,
+          #fbc2eb
+      );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.birthday-card h2 {
+  font-size: 3rem;
+
+  color: #ff7eb3;
+
+  text-shadow:
+      0 0 25px #ff7eb3;
+
+  margin-top: 20px;
+}
+
+.message {
+  margin-top: 35px;
+
+  color: white;
+
+  line-height: 2;
+}
+
+.birthday-card button {
+  margin-top: 40px;
+
+  padding: 16px 35px;
+
+  border: none;
+
+  border-radius: 35px;
+
+  background:
+      linear-gradient(
+          90deg,
+          #ff4b91,
+          #ff7eb3
+      );
+
+  color: white;
+
+  font-size: 1rem;
+
+  box-shadow:
+      0 0 25px rgba(255,105,180,.5);
+}
+
+.glow-circle {
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  background:
+      rgba(255,105,180,.15);
+
+  filter: blur(80px);
+}
+
+.floating-heart {
+  position: absolute;
+
+  bottom: -100px;
+
+  font-size: 1.5rem;
+
+  animation:
+      rise 8s linear infinite;
+
+  opacity: .7;
+}
+
+@keyframes rise {
+  from {
+      transform:
+          translateY(0);
+  }
+
+  to {
+      transform:
+          translateY(-120vh);
+  }
+}
